@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Martial Huot — Unity &amp; C# Developer | Software Engineer</title>
+  <meta name="description" content="Portfolio of Martial Huot, Unity &amp; C# Developer and Télécom SudParis engineer based in Greater Paris. Experience at Bigpoint GmbH and Green Panda Games." />
+  <meta property="og:title" content="Martial Huot — Unity &amp; C# Developer" />
+  <meta property="og:description" content="Software engineer specialized in Unity, C#, and real-time interactive applications. Open to Unity, C#, and .NET roles in France and internationally." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-card.svg" />
+  <meta name="theme-color" content="#08111A" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Martial Huot home">
+        <span class="brand-mark">MH</span>
+        <span class="brand-name">Martial Huot</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">Open to Unity, C# &amp; .NET roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Martial Huot
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Unity &amp; C# Developer · Software Engineer
+          </p>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Digital engineering graduate from <strong>Télécom SudParis</strong> with industry experience building live multiplayer UI systems at <strong>Bigpoint</strong> and internal mobile SDKs at <strong>Green Panda Games</strong>. Fluent in French, English, and German.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              <span data-i18n="hero.ctaProjects">View selected work</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact" data-i18n="hero.ctaContact">Get in touch</a>
+          </div>
+
+          <div class="social-row" aria-label="Social links">
+            <a class="social-link" href="https://github.com/martialhuot-1" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/martial-huot" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="social-link" href="https://couch-potator.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="itch.io">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="4"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><circle cx="15.5" cy="11" r="0.8" fill="currentColor"/><circle cx="17.5" cy="13" r="0.8" fill="currentColor"/></svg>
+              <span>itch.io</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="snapshot-card reveal" aria-label="Profile snapshot">
+          <div class="snapshot-header">
+            <span class="mono-label" data-i18n="snapshot.label">PROFILE SNAPSHOT</span>
+            <span class="snapshot-badge">C# · Unity</span>
+          </div>
+          <dl class="snapshot-list">
+            <div>
+              <dt data-i18n="snapshot.locationLabel">Based in</dt>
+              <dd data-i18n="snapshot.locationValue">Saint-Mandé (94), Greater Paris</dd>
+            </div>
+            <div>
+              <dt data-i18n="snapshot.focusLabel">Core focus</dt>
+              <dd data-i18n="snapshot.focusValue">Unity / C#, .NET, C++, UI &amp; tools</dd>
+            </div>
+            <div>
+              <dt data-i18n="snapshot.educationLabel">Education</dt>
+              <dd data-i18n="snapshot.educationValue">Télécom SudParis — Eng. Degree (VR/AR)</dd>
+            </div>
+            <div>
+              <dt data-i18n="snapshot.languagesLabel">Languages</dt>
+              <dd data-i18n="snapshot.languagesValue">FR (native) · EN (C2) · DE (fluent) · JP (A1)</dd>
+            </div>
+          </dl>
+          <div class="snapshot-footer">
+            <span data-i18n="snapshot.note">EU work authorization · France / Europe</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label" data-i18n="exp.eyebrow">01 / TRACK RECORD</span>
+          <h2 class="section-title" data-i18n="exp.title">Experience</h2>
+          <p class="section-desc" data-i18n="exp.desc">
+            Production game development, mobile SDK engineering, backend modernization, and applied machine learning across France and Germany.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">2024 – 2025</span>
+              <span class="timeline-loc" data-i18n="exp.bigpoint.loc">Hamburg, Germany</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.bigpoint.role">Unity Developer</h3>
+                  <p class="timeline-company">Bigpoint GmbH · <em>Farmerama</em></p>
+                </div>
+                <span class="pill-tag">Unity · C#</span>
+              </div>
+              <ul class="bullet-list" data-i18n-list="exp.bigpoint.bullets">
+                <li>Developed and maintained front-end and UI systems in Unity (C#) for the live multiplayer game <em>Farmerama</em>.</li>
+                <li>Collaborated daily with artists, game designers, and backend engineers in an international production team.</li>
+                <li>Handled feature planning, performance optimization, and bug resolution across live updates.</li>
+                <li>Built reusable, maintainable components supported by code reviews and technical documentation (Git, Jira).</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023</span>
+              <span class="timeline-loc" data-i18n="exp.gpg.loc">Paris, France</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.gpg.role">C++ / Unity Developer</h3>
+                  <p class="timeline-company">Green Panda Games</p>
+                </div>
+                <span class="pill-tag">Unity · C++ · Mobile</span>
+              </div>
+              <ul class="bullet-list" data-i18n-list="exp.gpg.bullets">
+                <li>Updated and maintained an internal Unity SDK covering monetization, telemetry, and analytics for mobile titles.</li>
+                <li>Engineered internal tools and supporting systems shipped in late-2023 game releases.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">2022</span>
+              <span class="timeline-loc" data-i18n="exp.erp.loc">Hamburg, Germany</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.erp.role">Backend Developer (Internship)</h3>
+                  <p class="timeline-company">GlobalERP</p>
+                </div>
+                <span class="pill-tag">Python · ERP</span>
+              </div>
+              <ul class="bullet-list" data-i18n-list="exp.erp.bullets">
+                <li>Migrated and updated order-entry software in Python within an enterprise ERP environment.</li>
+                <li>Contributed to integration and ongoing maintenance alongside the engineering team.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">2021</span>
+              <span class="timeline-loc" data-i18n="exp.visio.loc">Noisy-le-Grand, France</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.visio.role">Data Analyst (Internship)</h3>
+                  <p class="timeline-company">VisioTerra</p>
+                </div>
+                <span class="pill-tag">Python · ML</span>
+              </div>
+              <ul class="bullet-list" data-i18n-list="exp.visio.bullets">
+                <li>Automated vegetation zone classification on satellite imagery using machine learning to monitor a nature reserve in Africa.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label" data-i18n="proj.eyebrow">02 / SELECTED WORK</span>
+          <h2 class="section-title" data-i18n="proj.title">Projects &amp; Case Studies</h2>
+          <p class="section-desc" data-i18n="proj.desc">
+            A playable Unity rhythm game alongside archived university game projects — click any card for an engineering breakdown.
+          </p>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- Rhythm Shapes -->
+          <article class="project-card is-featured reveal" data-project="rhythm-shapes">
+            <div class="project-art art-rhythm" aria-hidden="true">
+              <svg viewBox="0 0 420 220" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="g-rhythm" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#065A82"/>
+                    <stop offset="100%" stop-color="#0B1E2E"/>
+                  </linearGradient>
+                </defs>
+                <rect width="420" height="220" fill="url(#g-rhythm)"/>
+                <g opacity="0.22" stroke="#7DD3FC" stroke-width="1">
+                  <line x1="0" y1="110" x2="420" y2="110"/>
+                  <line x1="0" y1="55" x2="420" y2="55"/>
+                  <line x1="0" y1="165" x2="420" y2="165"/>
+                </g>
+                <g fill="#38BDF8" opacity="0.85">
+                  <rect x="38" y="88" width="8" height="44" rx="4"/>
+                  <rect x="58" y="64" width="8" height="92" rx="4"/>
+                  <rect x="78" y="78" width="8" height="64" rx="4"/>
+                  <rect x="98" y="42" width="8" height="136" rx="4" fill="#2DD4BF"/>
+                  <rect x="118" y="74" width="8" height="72" rx="4"/>
+                  <rect x="138" y="52" width="8" height="116" rx="4"/>
+                  <rect x="158" y="84" width="8" height="52" rx="4"/>
+                  <rect x="178" y="34" width="8" height="152" rx="4" fill="#7DD3FC"/>
+                  <rect x="198" y="68" width="8" height="84" rx="4"/>
+                  <rect x="218" y="58" width="8" height="104" rx="4"/>
+                  <rect x="238" y="86" width="8" height="48" rx="4"/>
+                </g>
+                <polygon points="318,58 368,110 318,162 268,110" fill="none" stroke="#2DD4BF" stroke-width="3"/>
+                <polygon points="318,78 348,110 318,142 288,110" fill="#38BDF8" fill-opacity="0.28" stroke="#7DD3FC" stroke-width="1.5"/>
+                <circle cx="318" cy="110" r="6" fill="#ECF2F8"/>
+              </svg>
+              <span class="art-badge is-live" data-i18n="proj.playableBadge">Playable demo</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Unity · C#</span>
+                <span data-i18n="proj.rhythm.kind">Featured Game</span>
+              </div>
+              <h3>Rhythm Shapes</h3>
+              <p data-i18n="proj.rhythm.summary">
+                Rhythm game featuring a custom music analysis algorithm and procedural level generation synchronized to audio tracks.
+              </p>
+              <div class="project-actions">
+                <a class="btn-inline btn-inline-primary" href="https://ushermay.itch.io/rhythm-shapes" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="proj.playItch">Play on itch.io</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+                <button type="button" class="btn-inline open-modal-btn" data-project="rhythm-shapes" data-i18n="proj.details">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Doodle Fall -->
+          <article class="project-card reveal" data-project="doodle-fall">
+            <div class="project-art" aria-hidden="true">
+              <svg viewBox="0 0 420 180" preserveAspectRatio="xMidYMid slice">
+                <rect width="420" height="180" fill="#0C1E2E"/>
+                <g stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1">
+                  <path d="M0 36h420M0 72h420M0 108h420M0 144h420M60 0v180M120 0v180M180 0v180M240 0v180M300 0v180M360 0v180"/>
+                </g>
+                <rect x="64" y="130" width="76" height="12" rx="6" fill="#065A82" stroke="#38BDF8" stroke-opacity="0.5"/>
+                <rect x="172" y="96" width="84" height="12" rx="6" fill="#065A82" stroke="#2DD4BF" stroke-opacity="0.8"/>
+                <rect x="282" y="122" width="72" height="12" rx="6" fill="#065A82" stroke="#38BDF8" stroke-opacity="0.5"/>
+                <path d="M102 126 Q152 38 214 90 Q268 42 316 116" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6" opacity="0.7"/>
+                <circle cx="214" cy="70" r="14" fill="#2DD4BF" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="2.5"/>
+                <circle cx="214" cy="70" r="5" fill="#ECF2F8"/>
+              </svg>
+              <span class="art-badge is-archived" data-i18n="proj.archivedBadge">Archived · School project</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>C++ / Unity</span>
+                <span data-i18n="proj.doodle.kind">Arcade Platformer</span>
+              </div>
+              <h3>Doodle Fall</h3>
+              <p data-i18n="proj.doodle.summary">
+                Reimagining of a classic arcade platformer built with a custom physics engine and original gameplay mechanics.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="btn-inline open-modal-btn" data-project="doodle-fall" data-i18n="proj.details">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gravitime -->
+          <article class="project-card reveal" data-project="gravitime">
+            <div class="project-art" aria-hidden="true">
+              <svg viewBox="0 0 420 180" preserveAspectRatio="xMidYMid slice">
+                <rect width="420" height="180" fill="#0A1A28"/>
+                <circle cx="210" cy="90" r="64" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+                <circle cx="210" cy="90" r="44" fill="none" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="10 6"/>
+                <line x1="210" y1="22" x2="210" y2="158" stroke="#7DD3FC" stroke-opacity="0.18" stroke-width="1"/>
+                <path d="M110 52 L175 52 M163 40 L175 52 L163 64" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M310 128 L245 128 M257 116 L245 128 L257 140" fill="none" stroke="#2DD4BF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="210" y1="90" x2="210" y2="58" stroke="#ECF2F8" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="210" y1="90" x2="236" y2="104" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="210" cy="90" r="5" fill="#ECF2F8"/>
+              </svg>
+              <span class="art-badge is-archived" data-i18n="proj.archivedBadge">Archived · School project</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span data-i18n="proj.gravitime.stack">Game Design · Dev</span>
+                <span data-i18n="proj.gravitime.kind">Puzzle Platformer</span>
+              </div>
+              <h3>Gravitime</h3>
+              <p data-i18n="proj.gravitime.summary">
+                Puzzle platformer centered on time and gravity manipulation mechanics, combining spatial reasoning with tight platforming.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="btn-inline open-modal-btn" data-project="gravitime" data-i18n="proj.details">Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Honest GitHub momentum banner -->
+        <div class="github-banner reveal">
+          <div class="github-banner-copy">
+            <span class="mono-label" data-i18n="gh.eyebrow">OPEN SOURCE &amp; NEXT UP</span>
+            <p data-i18n="gh.text">
+              I'm currently organizing my GitHub profile to publish clean code samples — including a standalone <strong>C# / .NET</strong> showcase project alongside documentation for past game prototypes.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="https://github.com/martialhuot-1" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="gh.cta">Follow on GitHub</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Education -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label" data-i18n="skills.eyebrow">03 / TOOLKIT &amp; BACKGROUND</span>
+          <h2 class="section-title" data-i18n="skills.title">Skills &amp; Education</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="panel reveal">
+            <h3 class="panel-title" data-i18n="skills.techTitle">Technical Stack</h3>
+            <div class="skill-group">
+              <h4 data-i18n="skills.languages">Languages</h4>
+              <div class="chip-list">
+                <span class="chip chip-primary">C#</span>
+                <span class="chip">C++</span>
+                <span class="chip">C</span>
+                <span class="chip">SQL</span>
+                <span class="chip">Python</span>
+                <span class="chip">Java</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4 data-i18n="skills.frameworks">Engines &amp; Frameworks</h4>
+              <div class="chip-list">
+                <span class="chip chip-primary">Unity</span>
+                <span class="chip chip-primary">.NET</span>
+                <span class="chip">Godot</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4 data-i18n="skills.tools">Tools &amp; Workflow</h4>
+              <div class="chip-list">
+                <span class="chip">Git</span>
+                <span class="chip">Visual Studio</span>
+                <span class="chip">Rider</span>
+                <span class="chip">Android Studio</span>
+                <span class="chip">Jira</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4 data-i18n="skills.os">Environments</h4>
+              <div class="chip-list">
+                <span class="chip">Windows 10–11</span>
+                <span class="chip">Linux (Kubuntu)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel reveal">
+            <h3 class="panel-title" data-i18n="edu.title">Education</h3>
+
+            <div class="edu-item">
+              <div class="edu-head">
+                <h4>Télécom SudParis</h4>
+                <span class="timeline-date">2020 – 2023</span>
+              </div>
+              <p class="edu-degree" data-i18n="edu.tsp.degree">Generalist Digital Engineering Degree (Diplôme d'ingénieur)</p>
+              <p class="edu-detail" data-i18n="edu.tsp.detail">
+                Évry-Courcouronnes · Specialization in Video Games &amp; Digital Interactions (VR / AR interfaces).
+              </p>
+              <p class="edu-note" data-i18n="edu.tsp.coursework">
+                Other coursework included a software energy efficiency study (Python) and a team-managed music app prototype for a guitarist client.
+              </p>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-head">
+                <h4>Lycée Charlemagne &amp; Lycée Chaptal</h4>
+                <span class="timeline-date">2017 – 2020</span>
+              </div>
+              <p class="edu-degree" data-i18n="edu.cpge.degree">Preparatory Classes (CPGE) — Mathematics &amp; Physics (MP)</p>
+              <p class="edu-detail" data-i18n="edu.cpge.detail">Paris · Intensive foundation in mathematics, algorithms, and engineering sciences.</p>
+            </div>
+
+            <div class="skill-group beyond-group">
+              <h4 data-i18n="beyond.title">Community &amp; Interests</h4>
+              <p class="beyond-text" data-i18n="beyond.text">
+                Elected RPG section lead at Télécom SudParis (Club Jeux), member of the Game Dev and Choir clubs. Passionate about video games, tabletop RPGs (game mastering in French and English), and LARP.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-intro">
+            <span class="mono-label" data-i18n="contact.eyebrow">04 / GET IN TOUCH</span>
+            <h2 class="section-title" data-i18n="contact.title">Let's build something reliable.</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Looking for a <strong>Unity / C#</strong> or <strong>.NET Software Engineer</strong> who adapts fast across international teams? Send a message directly here — or reach out on LinkedIn.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/martial-huot" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+                <span data-i18n="contact.linkedinBtn">Message on LinkedIn</span>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/martialhuot-1" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="btn btn-ghost" href="https://couch-potator.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" method="POST" novalidate>
+            <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name" data-i18n="form.nameLabel">Name</label>
+                <input id="contact-name" name="name" type="text" required autocomplete="name" data-i18n-placeholder="form.namePlaceholder" placeholder="Your name" />
+              </div>
+              <div class="form-field">
+                <label for="contact-email" data-i18n="form.emailLabel">Work email</label>
+                <input id="contact-email" name="email" type="email" required autocomplete="email" data-i18n-placeholder="form.emailPlaceholder" placeholder="you@company.com" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="contact-company"><span data-i18n="form.companyLabel">Company / Role</span> <span class="label-optional" data-i18n="form.optional">(optional)</span></label>
+              <input id="contact-company" name="company" type="text" autocomplete="organization" data-i18n-placeholder="form.companyPlaceholder" placeholder="e.g. Studio / Unity Developer" />
+            </div>
+            <div class="form-field">
+              <label for="contact-message" data-i18n="form.messageLabel">Message</label>
+              <textarea id="contact-message" name="message" rows="4" required data-i18n-placeholder="form.messagePlaceholder" placeholder="Tell me briefly about the team, role, or project..."></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="contact-submit">
+                <span data-i18n="form.submitBtn">Send message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <span class="form-privacy" data-i18n="form.privacy">Delivered via Formspree · email kept private</span>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Martial Huot · <span data-i18n="footer.location">Saint-Mandé, France</span></p>
+      <a href="#top" class="back-top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case study modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="mono-label" id="modal-meta"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-section">
+        <h4 data-i18n="modal.highlights">Key focus</h4>
+        <ul class="bullet-list" id="modal-highlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h4 data-i18n="modal.stack">Stack &amp; context</h4>
+        <div class="chip-list" id="modal-tags"></div>
+      </div>
+      <div class="modal-footer" id="modal-links"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
