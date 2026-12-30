@@ -31,6 +31,7 @@ Double-click `index.html` to open it in any browser.
 - `index.html` — Semantic page structure, metadata, and accessible modals.
 - `styles.css` — Responsive dark ocean theme matching your redesigned CV (`#065A82`).
 - `script.js` — `SITE_CONFIG`, full EN/FR translations (`I18N`), project case-study data (`PROJECTS`), modal, and subtle hero canvas.
+- `assets/martial-huot.jpg` — Cropped square portrait photo used in the profile snapshot card.
 - `assets/favicon.svg` — Site icon (`MH`).
 - `assets/og-card.svg` — Social preview graphic.
 - `.nojekyll` — Tells GitHub Pages to serve the static files directly as-is.

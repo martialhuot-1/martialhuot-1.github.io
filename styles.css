@@ -390,11 +390,37 @@ button {
 .snapshot-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  gap: 16px;
   margin-bottom: 18px;
-  padding-bottom: 14px;
+  padding-bottom: 16px;
   border-bottom: 1px solid var(--border);
+}
+
+.snapshot-avatar {
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid rgba(56, 189, 248, 0.4);
+  box-shadow: 0 0 0 4px rgba(6, 90, 130, 0.28), 0 10px 24px rgba(2, 8, 15, 0.45);
+}
+
+.snapshot-identity {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.snapshot-name {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
 }
 
 .mono-label {
@@ -631,6 +657,11 @@ button {
 .art-badge.is-live {
   border-color: rgba(45, 212, 191, 0.45);
   color: #b7f9ee;
+}
+
+.art-badge.is-dev {
+  border-color: rgba(251, 191, 36, 0.45);
+  color: #fde68a;
 }
 
 .art-badge.is-archived {
