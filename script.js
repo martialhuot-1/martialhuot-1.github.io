@@ -8,6 +8,7 @@ const SITE_CONFIG = {
   linkedin: "https://www.linkedin.com/in/martial-huot",
   itchio: "https://couch-potator.itch.io/",
   rhythmShapesItch: "https://ushermay.itch.io/rhythm-shapes",
+  huskMakerItch: "https://couch-potator.itch.io/husk-maker",
   // Paste your Formspree endpoint here, e.g. "https://formspree.io/f/abcd1234"
   formspreeEndpoint: "https://formspree.io/f/xvkrlkvj"
 };
@@ -24,13 +25,13 @@ const I18N = {
     "hero.status": "Open to Unity, C# & .NET roles",
     "hero.subtitle": "Unity & C# Developer · Software Engineer",
     "hero.lead":
-      "Digital engineering graduate from <strong>Télécom SudParis</strong> with industry experience building live multiplayer UI systems at <strong>Bigpoint</strong> and internal mobile SDKs at <strong>Green Panda Games</strong>. Fluent in French, English, and German.",
+      "Digital engineering graduate from <strong>Télécom SudParis</strong> with industry experience building live multiplayer UI systems at <strong>Bigpoint</strong> and internal mobile SDKs at <strong>Green Panda Games (Ubisoft)</strong>. Fluent in French, English, and German.",
     "hero.ctaProjects": "View selected work",
     "hero.ctaContact": "Get in touch",
 
     "snapshot.label": "PROFILE SNAPSHOT",
     "snapshot.locationLabel": "Based in",
-    "snapshot.locationValue": "Saint-Mandé (94), Greater Paris",
+    "snapshot.locationValue": "Paris, France",
     "snapshot.focusLabel": "Core focus",
     "snapshot.focusValue": "Unity / C#, .NET, C++, UI & tools",
     "snapshot.educationLabel": "Education",
@@ -72,15 +73,20 @@ const I18N = {
     "proj.eyebrow": "02 / SELECTED WORK",
     "proj.title": "Projects & Case Studies",
     "proj.desc":
-      "A playable Unity rhythm game alongside archived university game projects — click any card for an engineering breakdown.",
+      "Playable Unity and Godot game projects alongside archived university prototypes — click any card for an engineering breakdown.",
     "proj.playableBadge": "Playable demo",
+    "proj.devBadge": "In development · Playtest",
     "proj.archivedBadge": "Archived · School project",
     "proj.playItch": "Play on itch.io",
+    "proj.viewItch": "View on itch.io",
     "proj.details": "Details",
 
     "proj.rhythm.kind": "Featured Game",
     "proj.rhythm.summary":
       "Rhythm game featuring a custom music analysis algorithm and procedural level generation synchronized to audio tracks.",
+    "proj.husk.kind": "Sci-Fi Horror Incremental",
+    "proj.husk.summary":
+      "My largest solo project to date — a modular Godot 4 incremental game featuring a persistent save &amp; settings system, signal-driven architecture, data-driven resources, and Web/Windows optimization.",
     "proj.doodle.kind": "Arcade Platformer",
     "proj.doodle.summary":
       "Reimagining of a classic arcade platformer built with a custom physics engine and original gameplay mechanics.",
@@ -138,7 +144,7 @@ const I18N = {
     "form.error": "Something went wrong sending your message. Please try again or reach out on LinkedIn.",
     "form.notConfigured": "Form not connected yet — paste your Formspree URL in script.js (SITE_CONFIG.formspreeEndpoint). In the meantime, feel free to message me on LinkedIn.",
 
-    "footer.location": "Saint-Mandé, France",
+    "footer.location": "Paris, France",
     "footer.top": "Back to top ↑",
 
     "modal.highlights": "Key focus",
@@ -158,13 +164,13 @@ const I18N = {
     "hero.status": "À l'écoute d'opportunités Unity, C# & .NET",
     "hero.subtitle": "Développeur Unity & C# · Ingénieur logiciel",
     "hero.lead":
-      "Ingénieur diplômé de <strong>Télécom SudParis</strong>, avec une expérience industrielle en systèmes UI multijoueurs live chez <strong>Bigpoint</strong> et en SDK mobile interne chez <strong>Green Panda Games</strong>. Français, anglais et allemand.",
+      "Ingénieur diplômé de <strong>Télécom SudParis</strong>, avec une expérience industrielle en systèmes UI multijoueurs live chez <strong>Bigpoint</strong> et en SDK mobile interne chez <strong>Green Panda Games (Ubisoft)</strong>. Français, anglais et allemand.",
     "hero.ctaProjects": "Voir les projets",
     "hero.ctaContact": "Me contacter",
 
     "snapshot.label": "EN BREF",
     "snapshot.locationLabel": "Localisation",
-    "snapshot.locationValue": "Saint-Mandé (94), Île-de-France",
+    "snapshot.locationValue": "Paris, France",
     "snapshot.focusLabel": "Domaine clé",
     "snapshot.focusValue": "Unity / C#, .NET, C++, UI & outils",
     "snapshot.educationLabel": "Formation",
@@ -206,15 +212,20 @@ const I18N = {
     "proj.eyebrow": "02 / PROJETS SÉLECTIONNÉS",
     "proj.title": "Projets & études de cas",
     "proj.desc":
-      "Un jeu de rythme Unity jouable accompagné de projets de jeux universitaires archivés — cliquez sur une carte pour afficher le détail.",
+      "Projets de jeux Unity et Godot jouables accompagnés de prototypes universitaires archivés — cliquez sur une carte pour afficher le détail.",
     "proj.playableBadge": "Démo jouable",
+    "proj.devBadge": "En développement · Playtest",
     "proj.archivedBadge": "Archivé · Projet scolaire",
     "proj.playItch": "Jouer sur itch.io",
+    "proj.viewItch": "Voir sur itch.io",
     "proj.details": "Détails",
 
     "proj.rhythm.kind": "Projet phare",
     "proj.rhythm.summary":
       "Jeu de rythme intégrant un algorithme d'analyse musicale et une génération procédurale de niveaux synchronisés à la musique.",
+    "proj.husk.kind": "Incrémental Horreur Sci-Fi",
+    "proj.husk.summary":
+      "Mon projet solo le plus ambitieux à ce jour : jeu incrémental modulaire sous Godot 4 avec système de sauvegarde/options persistant, architecture pilotée par signaux et ressources, et optimisation Web/Windows.",
     "proj.doodle.kind": "Plateforme arcade",
     "proj.doodle.summary":
       "Relecture d'un jeu de plateforme arcade avec moteur physique personnalisé et mécaniques de gameplay originales.",
@@ -272,7 +283,7 @@ const I18N = {
     "form.error": "L'envoi a échoué. Veuillez réessayer ou me contacter sur LinkedIn.",
     "form.notConfigured": "Formulaire pas encore connecté — collez votre URL Formspree dans script.js (SITE_CONFIG.formspreeEndpoint). En attendant, contactez-moi sur LinkedIn.",
 
-    "footer.location": "Saint-Mandé, France",
+    "footer.location": "Paris, France",
     "footer.top": "Haut de page ↑",
 
     "modal.highlights": "Points clés",
@@ -308,6 +319,36 @@ const PROJECTS = {
         "Conception d'un algorithme d'analyse musicale pour détecter les temps et repères rythmiques.",
         "Génération procédurale de niveaux traduisant la musique en séquences jouables.",
         "Publication d'une version jouable directement sur itch.io."
+      ]
+    }
+  },
+  "husk-maker": {
+    tags: ["Godot 4", "GDScript", "Save System", "Modular Architecture", "GL Compatibility", "HTML5 & Windows"],
+    links: [
+      { labelKey: "proj.viewItch", url: SITE_CONFIG.huskMakerItch, primary: true }
+    ],
+    en: {
+      meta: "GODOT 4  ·  HTML5 & WINDOWS  ·  IN DEVELOPMENT",
+      title: "HUSK_MAKER",
+      summary:
+        "My largest-scale solo project compared to earlier games — a multi-scene Godot 4 incremental built to practice persistent save systems, clean modular code, and lean cross-platform optimization.",
+      highlights: [
+        "Persistent save & settings system: implemented ConfigFile-based persistence via dedicated GlobalState and Settings autoloads, tracking multi-run progression, meta-upgrades, unlocked endings, and display/accessibility options with safe reset handling.",
+        "Modular, decoupled architecture: split logic into focused single-responsibility systems (simulation core, upgrade manager, metabolic controller, terminal logger, UI manager) connected via Godot signals so gameplay math, visuals, and persistence stay independent.",
+        "Data-driven & optimized: authored upgrades as reusable .tres custom resources using runtime-only state tracking (zero resource mutation), and moved rendering to GL Compatibility for leaner performance across both desktop and HTML5 builds.",
+        "Larger production scope: spans a full multi-scene flow (title, live simulation, meta-progression archive, endings, pause, options, transitions), shipped as both Web and Windows playtest builds on itch.io."
+      ]
+    },
+    fr: {
+      meta: "GODOT 4  ·  HTML5 & WINDOWS  ·  EN DÉVELOPPEMENT",
+      title: "HUSK_MAKER",
+      summary:
+        "Mon projet solo le plus conséquent par rapport à mes précédents jeux — un jeu incrémental multi-scènes sous Godot 4 axé sur la persistance des données, la modularité du code et l'optimisation multiplateforme.",
+      highlights: [
+        "Système de sauvegarde & options persistant : persistance via ConfigFile et autoloads dédiés (GlobalState, Settings) suivant la progression multi-parties, les méta-améliorations, les fins débloquées et les préférences d'accessibilité, avec réinitialisation sécurisée.",
+        "Architecture modulaire découplée : séparation claire en systèmes spécialisés (cœur de simulation, gestionnaire d'améliorations, contrôleur métabolique, logger terminal, UI) reliés par signaux Godot.",
+        "Approche pilotée par données & optimisation : améliorations définies en ressources .tres réutilisables avec état d'exécution isolé (sans mutation des assets), et migration vers GL Compatibility pour de meilleures performances Web (HTML5) et Windows.",
+        "Envergure accrue : boucle multi-scènes complète (titre, simulation temps réel, archive de méta-progression, fins, pause, options, transitions), déployée en playtest Web et Windows sur itch.io."
       ]
     }
   },
